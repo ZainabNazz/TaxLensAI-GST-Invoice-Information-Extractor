@@ -1,6 +1,6 @@
-# 🔍 InvoiScope - GST Invoice Information Extractor
+# 🔍 TaxLensAI - GST Invoice Information Extractor
 
-**InvoiScope** is an intelligent GST invoice information extraction system powered by YOLOv9c object detection and OCR technology. Extract key information from GST invoices with high accuracy and confidence through an intuitive web interface.
+**TaxLensAI** is an intelligent GST invoice information extraction system powered by YOLOv9c object detection and OCR technology. Extract key information from GST invoices with high accuracy and confidence through an intuitive web interface.
 
 ## 📋 Table of Contents
 - [Features](#-features)
@@ -45,53 +45,6 @@
 - **System Memory**: Minimum 4GB RAM recommended
 - **Storage**: ~2GB for dependencies and model files
 
-### Step 1: Clone Repository
-```bash
-git clone https://github.com/ayush2635/Invoiscope.git
-cd Invoiscope
-```
-
-### Step 2: Create Virtual Environment (Recommended)
-```bash
-# Windows
-python -m venv venv
-venv\Scripts\activate
-
-# macOS/Linux
-python3 -m venv venv
-source venv/bin/activate
-```
-
-### Step 3: Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### Step 4: Install Tesseract OCR
-
-**Windows:**
-1. Download from: https://github.com/UB-Mannheim/tesseract/wiki
-2. Install and add to PATH
-3. Verify: `tesseract --version`
-
-**macOS:**
-```bash
-brew install tesseract
-```
-
-**Ubuntu/Debian:**
-```bash
-sudo apt-get install tesseract-ocr
-```
-
-### Step 5: Model Setup
-1. Place your trained YOLOv9c model file in the `models/` directory
-2. Rename it to: `gst_invoice_yolov9c_optimal.pt`
-3. Ensure the file path matches: `models/gst_invoice_yolov9c_optimal.pt`
-
-### Step 6: Verify Installation
-```bash
-python -c "import streamlit, cv2, pytesseract; print('All dependencies installed successfully!')"
 ```
 
 ## 🔧 Usage
@@ -157,7 +110,7 @@ OCR_CONFIGS = {
 ## 📁 Project Structure
 
 ```
-Invoiscope/
+TaxLensAI/
 ├── 📁 .streamlit/              # Streamlit configuration
 │   └── config.toml             # App settings and themes
 ├── 📁 assets/                  # Static assets
@@ -191,7 +144,7 @@ Invoiscope/
 
 ## 🎯 Supported GST Fields
 
-InvoiScope can extract **24 different types** of GST invoice fields organized into three main categories:
+TaxLensAI can extract **24 different types** of GST invoice fields organized into three main categories:
 
 ### 📄 Invoice Metadata (7 fields)
 - **Invoice Number**: Unique invoice identifier
@@ -505,7 +458,7 @@ results = extractor.extract_gst_information(image_path, confidence_threshold=0.5
 
 ## 🤝 Contributing
 
-We welcome contributions to improve InvoiScope! Here's how you can help:
+We welcome contributions to improve TaxLensAI! Here's how you can help:
 
 ### Development Setup
 
@@ -572,7 +525,7 @@ This project is licensed under the **MIT License**.
 
 <div align="center">
 
-**🔍 InvoiScope** - Making GST invoice processing intelligent and efficient!
+**🔍 TaxLensAI** - Making GST invoice processing intelligent and efficient!
 
 [![Made with Python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/)
 [![Powered by YOLOv9](https://img.shields.io/badge/Powered%20by-YOLOv9-blue.svg)](https://github.com/ultralytics/ultralytics)
