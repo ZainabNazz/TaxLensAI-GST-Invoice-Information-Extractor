@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['CGST', 'GSTIN', 'IGST', 'Invoice Date', 'Invoice Number', 'SGST', 'Total Amount']
+
+roboflow:
+  workspace: zainabs-workspace-asgjb
+  project: zainabs-workspace-asgjb
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/zainabs-workspace-asgjb/zainabs-workspace-asgjb/dataset
