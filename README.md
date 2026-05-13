@@ -487,33 +487,6 @@ We welcome contributions to improve TaxLensAI! Here's how you can help:
 - **🎨 UI/UX**: Enhance the user interface
 - **⚡ Performance**: Optimize processing speed and accuracy
 
-### Code Style
-
-- Follow PEP 8 guidelines
-- Use type hints where appropriate
-- Add docstrings for all functions and classes
-- Include unit tests for new features
-
-### Reporting Issues
-
-When reporting issues, please include:
-- Python version and operating system
-- Complete error messages and stack traces
-- Sample invoice images (with sensitive data removed)
-- Steps to reproduce the issue
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
-### MIT License Summary
-- ✅ Commercial use allowed
-- ✅ Modification allowed
-- ✅ Distribution allowed
-- ✅ Private use allowed
-- ❌ No warranty provided
-- ❌ No liability assumed
-
 ## 🙏 Acknowledgments
 
 - **Ultralytics**: For the excellent YOLOv9 implementation
